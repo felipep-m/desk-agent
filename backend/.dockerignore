@@ -1,0 +1,34 @@
+# --- Segredos e variáveis de ambiente ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Git e documentação ---
+.git/
+.gitignore
+README*.md
+Dockerfile
+.dockerignore
+
+# --- Windows / SO ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Editores / IDEs ---
+.vscode/
+.idea/
+*.swp

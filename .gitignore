@@ -1,0 +1,38 @@
+# --- Segredos e variáveis de ambiente ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python (Backend) ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Rust & Firmware (ESP32-S3) ---
+target/
+**/target/
+.embuild/
+Cargo.lock.bak
+# Caso use Arduino/PlatformIO no futuro
+.pio/
+build/
+
+# --- Windows / SO ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Editores / IDEs ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
