@@ -1,14 +1,21 @@
-from pydantic import BaseModel
+from typing import Literal
+from pydantic import BaseModel, Field
+
+AgentState = Literal["idle", "listening", "thinking", "responding", "error"]
+LedEffect = Literal["solid", "blink", "pulse", "off"]
+
 
 class LedCommand(BaseModel):
-    color: str = "#00FF00"   # hex pronto para o ESP32-S3 parsear
-    effect: str = "solid"    # solid | blink | pulse | off
+    color: str = Field(default="#00FF88", description="Cor hexadecimal RGB para o WS2812B")
+    effect: LedEffect = "solid"
+
 
 class AgentRequest(BaseModel):
     device_id: str = "esp32-s3-01"
     prompt: str
 
+
 class AgentResponse(BaseModel):
     reply: str
-    state: str = "idle"      # listening | thinking | responding | error
-    led: LedCommand = LedCommand()
+    state: AgentState = "responding"
+    led: LedCommand = Field(default_factory=LedCommand)

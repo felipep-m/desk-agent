@@ -1,0 +1,7 @@
+python-multipart
+fastapi
+uvicorn
+pydantic-settings 
+google-genai
+python-dotenv
+python-multipart

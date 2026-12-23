@@ -36,3 +36,6 @@ $RECYCLE.BIN/
 !.vscode/extensions.json
 .idea/
 *.swp
+
+# --- Teste audio ---
+test.wav
